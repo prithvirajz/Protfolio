@@ -6,6 +6,7 @@ import Header from './components/Header';
 import TerminalWindow from './components/TerminalWindow';
 import BackToTop from './components/BackToTop';
 import GitHubRepos from './components/GitHubRepos';
+import ResumeButton from './components/ResumeButton';
 import resumeData from './resumeData';
 import './App.css';
 
@@ -56,6 +57,9 @@ function App() {
           );
         })}
       </div>
+      <section id="resume">
+        <ResumeButton />
+      </section>
       <GitHubRepos />
       <BackToTop />
     </div>

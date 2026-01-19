@@ -7,7 +7,7 @@ const ResumeButton = () => {
   return (
     <div className="resume-button-container">
       <a
-        href="https://docs.google.com/document/d/154-0HNKgYXK5lHLNZvZS299ieDmGnwQFIBxYHnzHFyg/export?format=pdf"
+        href="https://drive.google.com/uc?export=download&id=1J2LQLEaeKD6a2OrKCF3XoRX3LW4WUiNP"
         target="_blank"
         rel="noopener noreferrer"
         className="resume-button"

@@ -70,3 +70,24 @@ pre {
 .terminal-body strong {
   font-weight: bold;
 }
+
+.terminal-body .project-button {
+  display: inline-block;
+  margin-top: 10px;
+  background-color: rgba(0, 0, 0, 0.8);
+  color: var(--primary-color, #00ff00);
+  border: 2px solid var(--primary-color, #00ff00);
+  padding: 10px 20px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.terminal-body .project-button:hover {
+  background-color: var(--primary-color, #00ff00);
+  color: #000;
+  transform: scale(1.05);
+}

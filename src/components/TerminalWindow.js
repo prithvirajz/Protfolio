@@ -1,6 +1,7 @@
 // src/components/TerminalWindow.js
 import React, { useEffect, useState, useRef } from 'react';
 import ReactMarkdown from 'react-markdown';
+import rehypeRaw from 'rehype-raw';
 import './TerminalWindow.css';
 
 const TerminalWindow = ({ title, id, content, start, onTypingComplete }) => {
@@ -42,7 +43,9 @@ const TerminalWindow = ({ title, id, content, start, onTypingComplete }) => {
           <div className="title">{title}</div>
         </div>
         <div className="terminal-body">
-          <ReactMarkdown>{displayedContent}</ReactMarkdown>
+          <ReactMarkdown rehypePlugins={[rehypeRaw]}>
+            {displayedContent}
+          </ReactMarkdown>
         </div>
       </div>
     </section>

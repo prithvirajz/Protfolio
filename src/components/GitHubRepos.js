@@ -11,7 +11,7 @@ const GitHubRepos = () => {
     const fetchRepos = async () => {
       try {
         const response = await axios.get(
-          'https://api.github.com/users/anurag629/repos',
+          'https://api.github.com/users/prithvirajz/repos',
         );
 
         // sort the repositories by the number of stars and forks

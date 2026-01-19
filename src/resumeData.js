@@ -1,143 +1,109 @@
 const resumeData = {
   intro: {
-    title: 'mlengineer@anurag: ~',
+    title: 'Introduction',
     content: `
-## ANURAG VERMA
-## Data Analyst and Python Developer
+## PRATHVIRAJ SINGH
+## Data Scientist | Machine Learning Engineer
 
 ### Contact Information
-- **Phone**: +91 8052027789
-- **Location**: Gurugram, India
-- **Email**: [akvermaav629@gmail.com](mailto:akvermaav629@gmail.com)
-- **LinkedIn**: [linkedin.com/in/anurag629](https://linkedin.com/in/anurag629)
-- **Website**: [codercops.tech](https://codercops.tech)
-- **Profile**: [profiles.datawars.io/akvermaav629](https://profiles.datawars.io/akvermaav629)`
+- **Phone**: +91 8887521358
+- **Location**: Gurugram, Haryana, India
+- **Email**: [theprathvirajz@gmail.com](mailto:theprathvirajz@gmail.com)
+- **LinkedIn**: [linkedin.com/in/prathviraj-singh-160b2725a](https://www.linkedin.com/in/prathviraj-singh-160b2725a/)
+
+### Professional Summary
+Data Analyst and Data Scientist with experience in machine learning, data analytics, and business intelligence. Strong background in Python, SQL, and Power BI, delivering actionable insights through data‑driven solutions. Currently working at CODERCOPS and upskilling in blockchain and Web3 fundamentals to apply analytics to staking systems, gaming ecosystems, and reward‑based platforms.`,
   },
 
   workExperience: {
-    title: 'mlengineer@anurag: ~/work_experience',
+    title: 'Work Experience',
     content: `
-## Work Experience
+### CODERCOPS — Data Analyst _(Jan 2025 – Present)_
+- Analyze business and operational data to identify trends, patterns, and performance gaps.
+- Build Power BI and Excel dashboards for KPI tracking and management reporting.
+- Perform data cleaning, validation, and transformation using Python and SQL.
+- Deliver actionable insights to improve efficiency and decision‑making.
 
-## Content Leader _(June 2023 – Present)_
-**DataWars**, Argentina (Remote)
-
-- Engineered content pipelines using **Airtable**, **Excel**, **Trello**, **Looker Studio**, and **Power BI**, enhancing data accuracy by 30% and streamlining content delivery by 35%.
-- Created and reviewed over **100** data science practice projects/labs for **Python**, **Pandas**, **MySQL**, and **Matplotlib**, improving user engagement.
-- Developed **60+** assertion functions in Python, reducing bug reports by 40%.
-- Collaborated with business users to capture requirements and ensure regulatory compliance.
-
-## Volunteer Machine Learning Engineer _(December 2022 – April 2023)_
-**IVY**, London (Remote)
-
-- Developed and maintained backend APIs integrating **NumPy**, **TensorFlow**, **PyTorch**, and **Jax**.
-- Designed and executed **100+** test cases, ensuring high software quality.
-- Enhanced frontend functionality through cross-functional team collaboration.`
+### Sparks Foundation — Machine Learning Intern _(2023 – 2024)_
+- Developed house price and stock price prediction models using machine learning.
+- Built a business data visualization dashboard using Excel.
+- Performed EDA and data preprocessing using Pandas and NumPy to improve data quality.
+- Applied regression and forecasting techniques to support business insights.`,
   },
 
   education: {
-    title: 'mlengineer@anurag: ~/education',
+    title: 'Education',
     content: `
-## Education
+### B.Tech in Computer Science Engineering _(2020 – 2024)_
+**Institute of Engineering & Technology, Agra**
 
-## Bachelor of Engineering - Computer Science _(2020 – 2024)_
-**Dr. Bhimrao Ambedkar University**, Agra, India
-
-**Relevant Coursework:**
-- Data Structures and Algorithms
-- Database Management Systems
-- MySQL
-- Machine Learning`
+### Class XII (PCM) _(2018 – 2019)_
+**Jagran Public School, Lucknow**`,
   },
 
   projects: {
-    title: 'mlengineer@anurag: ~/projects',
+    title: 'Projects',
     content: `
-## Projects
+### DrowseGuard — Driver Drowsiness Detection
+- Built a real-time driver drowsiness detection system using computer vision and Eye Aspect Ratio (EAR).
+- Processed live webcam video to monitor eye movement and detect fatigue.
+- Triggered instant visual and audio alerts to prevent drowsiness-related accidents.
+<a href="https://driver-drowsiness-detection-gsjgfdg57enjklwvhgs2ta.streamlit.app/" class="project-button" target="_blank" rel="noopener noreferrer">Try DrowseGuard</a>
 
-## Real-Time Culprit Detection System [GitHub](https://github.com/anurag629/culprit-detection)
+### Iris Flower Prediction — Regression Model
+- Developed a machine learning model to classify iris flower species using Scikit-Learn.
+- Performed data preprocessing and exploratory data analysis to improve model accuracy.
+- Achieved high prediction accuracy using supervised learning techniques.
 
-- Developed a comprehensive web application for surveillance using **FastAPI** and **Next.js**.
-- Integrated **OpenCV** for real-time camera detection and management.
-- Implemented AI-driven features for person management with real-time detection and face recognition.
-- Designed a user-friendly interface with **Tailwind CSS** and containerized the application with **Docker**.
+### Fruits & Vegetable Classification
+- Built a deep learning image classification model using transfer learning.
+- Trained the model on 120+ fruit and vegetable categories.
+- Improved classification performance through data augmentation and fine-tuning.
 
-## Question Answering System with RAG [GitHub](https://github.com/anurag629/qa-system-rag)
+### Object Image Recognition
+- Developed a computer vision system to detect humans, vehicles, and everyday objects.
+- Implemented object detection using OpenCV and NumPy.
+- Processed images and video streams for real-time object recognition.
 
-- Created a system to answer questions from various file types using **Retrieval-Augmented Generation (RAG)**.
-- Utilized advanced NLP techniques for accurate information extraction and retrieval.
-
-## BOTANISCAN [GitHub](https://github.com/anurag629/botaniscan)
-
-- Developed a platform for identifying medicinal plants from images using **FastAPI**, **Next.js**, **Docker**, and **Hugging Face API**.
-- Implemented a chatbot for detailed plant information and research discussions using **Google Palm/Gemini API**.
-
-## StartSphere: A Solution for Emerging Entrepreneurs [GitHub](https://github.com/anurag629/startsphere)
-
-- **YourStory Hackathon - 1st Prize Winner**
-- Contribution: Frontend UI development using **React JS** and **Tailwind CSS**. Contributed to building a machine learning mentor matching algorithm.
-- Developed a platform to assist emerging entrepreneurs in navigating the startup ecosystem.
-- Implemented a machine learning-based cosine similarity algorithm using NLP for effective mentor matching and resource recommendations.`
+### Handwritten Digit Recognition 
+- Built a deep learning model to recognize handwritten digits from image data.
+- Preprocessed image datasets to improve model accuracy and consistency.
+- Trained and evaluated the model using neural networks for digit classification.
+`,
   },
 
   certifications: {
-    title: 'mlengineer@anurag: ~/certifications',
+    title: 'Certifications',
     content: `
-## Certifications
 
-## Machine Learning Bootcamp _(September 2022 – January 2023)_
-**Google Developers ML Bootcamp**, India (Online)
-
-- Covered deep learning theory through Coursera’s **Deep Learning Specialization** by **Andrew Ng**.
-- Participated in **Kaggle** competitions applying concepts to real-world data challenges.
-- Received mentorship and support from Google.
-
-## Deep Learning Specialization _(September 2022 – January 2023)_
-**Coursera** (Online)
-
-- Completed courses on **Neural Networks**, **Sequence Models**, **CNNs**, and techniques for improving deep neural networks through hyperparameter tuning, regularization, and optimization.`
+- Python — University of Michigan
+- Machine Learning — Andrew Ng (Coursera)
+- Machine Learning — Udemy
+- Responsible AI — DeepLearning.AI 
+- Introduction to Large Language Models — DeepLearning.AI 
+- Transformer Models and BERT — DeepLearning.AI 
+- Career Skills in Data Analytics — University of Michigan`,
   },
 
   skills: {
-    title: 'mlengineer@anurag: ~/skills',
+    title: 'Core Skills',
     content: `
-## Skills
-
-**Programming Languages:**
-- Python
-- SQL
-- C++
-- JavaScript
-
-**Frameworks/Tools:**
-- Django
-- React
-- TensorFlow
-- Keras
-- Scikit-learn
-- NumPy
-- Pandas
-- Matplotlib
-- SQLite
-- Docker
-- RAG
-- HuggingFace
-- Looker Studio
-- Power BI
-
-**Version Control:**
-- Git & GitHub
-
-**Soft Skills:**
-- Project Management
-- Team Collaboration
-- Problem-Solving
-- Quality Assurance
-
-**Intermediate Skills:**
-- Excel
-- Analyzing Large Data Sets
-- Neo4J`
+* Python
+* SQL
+* Machine Learning
+* Data Analysis
+* Power BI
+* MS Excel
+* Pandas
+* NumPy
+* Scikit-learn
+* Data Cleaning
+* Exploratory Data Analysis (EDA)
+* Regression
+* Classification
+* Deep Learning
+* OpenCV
+* Data Visualization`,
   },
 };
 
